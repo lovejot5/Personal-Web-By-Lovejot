@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Daisy Commands</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- GSAP -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- Background Shapes -->
+  <div class="bg-shapes">
+    <span class="shape s1"></span>
+    <span class="shape s2"></span>
+    <span class="shape s3"></span>
+  </div>
+
+  <!-- NAV -->
+  <nav>
+    <strong>Daisy</strong>
+    <div>
+      <a href="/daisy">Home</a>
+      <a href="/daisy/commands">Commands</a>
+      <a href="/daisy/docs">Docs</a>
+      <a href="/daisy/dashboard">Dashboard</a>
+    </div>
+  </nav>
+
+  <section>
+    <h2 class="section-title fade">Commands</h2>
+
+    <div class="feature-grid">
+      <div class="card fade"><strong>/play</strong><br>Play a song</div>
+      <div class="card fade"><strong>/pause</strong><br>Pause playback</div>
+      <div class="card fade"><strong>/resume</strong><br>Resume music</div>
+      <div class="card fade"><strong>/skip</strong><br>Skip current track</div>
+      <div class="card fade"><strong>/queue</strong><br>View queue</div>
+      <div class="card fade"><strong>/loop</strong><br>Loop tracks</div>
+      <div class="card fade"><strong>/autoplay</strong><br>Smart autoplay</div>
+      <div class="card fade"><strong>/volume</strong><br>Adjust volume</div>
+    </div>
+  </section>
+
+  <script src="animations.js"></script>
+</body>
+</html>
