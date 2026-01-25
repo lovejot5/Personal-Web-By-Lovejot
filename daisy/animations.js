@@ -1,20 +1,63 @@
+// Register GSAP plugins
 gsap.registerPlugin(ScrollTrigger);
 
-// Hero entrance animation
-gsap.to(".fade", {
-  opacity: 1,
-  y: 0,
-  duration: 1.2,
-  stagger: 0.25,
-  ease: "power3.out",
-  delay: 0.3
+/* ===============================
+   Fade-in on scroll (all pages)
+================================ */
+gsap.utils.toArray(".fade").forEach((el) => {
+  gsap.to(el, {
+    opacity: 1,
+    y: 0,
+    duration: 1,
+    ease: "power3.out",
+    scrollTrigger: {
+      trigger: el,
+      start: "top 85%",
+    },
+  });
 });
 
-// Floating background glow dots (soft motion effect)
-gsap.to(".hero", {
-  backgroundPosition: "200% 200%",
-  duration: 30,
+/* ===============================
+   Floating background shapes
+   (very subtle, premium motion)
+================================ */
+gsap.to(".s1", {
+  y: 40,
+  duration: 14,
   repeat: -1,
   yoyo: true,
-  ease: "linear"
+  ease: "sine.inOut",
+});
+
+gsap.to(".s2", {
+  y: -30,
+  duration: 18,
+  repeat: -1,
+  yoyo: true,
+  ease: "sine.inOut",
+});
+
+gsap.to(".s3", {
+  y: 25,
+  duration: 20,
+  repeat: -1,
+  yoyo: true,
+  ease: "sine.inOut",
+});
+
+/* ===============================
+   FAQ Accordion
+================================ */
+document.querySelectorAll(".faq-q").forEach((q) => {
+  q.addEventListener("click", () => {
+    const a = q.nextElementSibling;
+
+    // Close other open answers
+    document.querySelectorAll(".faq-a").forEach((el) => {
+      if (el !== a) el.style.display = "none";
+    });
+
+    // Toggle current
+    a.style.display = a.style.display === "block" ? "none" : "block";
+  });
 });
