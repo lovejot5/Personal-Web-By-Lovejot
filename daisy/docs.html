@@ -19,17 +19,37 @@
     <span class="shape s3"></span>
   </div>
 
-  <!-- NAV -->
-  <nav>
-    <strong>Daisy</strong>
-    <div>
-      <a href="/daisy">Home</a>
-      <a href="/daisy/commands">Commands</a>
-      <a href="/daisy/docs">Docs</a>
-      <a href="/daisy/dashboard">Dashboard</a>
+  <!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-dot"></span>
+      Daisy
     </div>
-  </nav>
 
+    <!-- Desktop Nav -->
+    <nav class="nav-desktop">
+      <a id="navHome">Home</a>
+      <a id="navCommands">Commands</a>
+      <a id="navDocs">Docs</a>
+      <a class="btn primary small" id="inviteBtn">Add to Discord</a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a class="menu-item" id="mNavHome">Home</a>
+    <a class="menu-item" id="mNavCommands">Commands</a>
+    <a class="menu-item" id="mNavDocs">Docs</a>
+
+    <a class="menu-btn-primary" id="mInviteBtn">
+      Add to Discord
+    </a>
+  </div>
+</header>
   <section>
     <h2 class="section-title fade">Getting Started</h2>
     <p class="fade">
