@@ -14,41 +14,10 @@ body {
 }
 
 /* ===============================
-   Navigation
-================================ */
-nav {
-  position: fixed;
-  top: 0;
-  width: 100%;
-  padding: 18px 28px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  backdrop-filter: blur(10px);
-  background: rgba(11, 22, 32, 0.7);
-  z-index: 10;
-}
-
-nav strong {
-  font-size: 1.1rem;
-}
-
-nav a {
-  color: #9fb3c8;
-  text-decoration: none;
-  margin-left: 18px;
-  font-weight: 500;
-}
-
-nav a:hover {
-  color: #ffffff;
-}
-
-/* ===============================
-   Sections
+   Sections & Layout
 ================================ */
 section {
-  padding: 120px 20px 90px;
+  padding: 160px 20px 90px;
   text-align: center;
 }
 
@@ -110,6 +79,11 @@ p {
 
 .btn.secondary:hover {
   background: #223a4d;
+}
+
+.btn.small {
+  padding: 10px 18px;
+  border-radius: 12px;
 }
 
 /* ===============================
@@ -178,7 +152,7 @@ p {
 }
 
 /* ===============================
-   CTA + Footer
+   CTA & Footer
 ================================ */
 .cta {
   background: radial-gradient(circle, #0f1d2a, #0b1620);
@@ -191,7 +165,7 @@ footer {
 }
 
 /* ===============================
-   Anim Helpers
+   Fade Animation Helper
 ================================ */
 .fade {
   opacity: 0;
@@ -220,3 +194,129 @@ footer {
 .s1 { top: 15%; left: 10%; }
 .s2 { top: 55%; right: 12%; }
 .s3 { bottom: 10%; left: 40%; }
+
+/* ===============================
+   Header (Responsive)
+================================ */
+.header {
+  position: fixed;
+  top: 18px;
+  left: 0;
+  right: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.header-inner {
+  pointer-events: auto;
+  width: calc(100% - 32px);
+  max-width: 1100px;
+  background: rgba(15, 25, 35, 0.75);
+  backdrop-filter: blur(14px);
+  border-radius: 22px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.logo-dot {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* Desktop Nav */
+.nav-desktop {
+  display: none;
+  align-items: center;
+  gap: 22px;
+}
+
+.nav-desktop a {
+  color: #9fb3c8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-desktop a:hover {
+  color: #ffffff;
+}
+
+/* Mobile Menu Button */
+.menu-btn {
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  color: white;
+  font-size: 20px;
+  padding: 8px 14px;
+  border-radius: 14px;
+  cursor: pointer;
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  position: absolute;
+  top: 74px;
+  width: calc(100% - 32px);
+  max-width: 1100px;
+  background: rgba(15, 25, 35, 0.85);
+  backdrop-filter: blur(16px);
+  border-radius: 20px;
+  padding: 18px;
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+  pointer-events: auto;
+}
+
+.menu-item {
+  color: #9fb3c8;
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: 12px;
+}
+
+.menu-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: white;
+}
+
+.menu-btn-primary {
+  margin-top: 6px;
+  text-align: center;
+  padding: 14px;
+  border-radius: 14px;
+  font-weight: 600;
+  color: black;
+  text-decoration: none;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* ===============================
+   Desktop Breakpoint
+================================ */
+@media (min-width: 900px) {
+  .menu-btn {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: none !important;
+  }
+
+  .nav-desktop {
+    display: flex;
+  }
+}
