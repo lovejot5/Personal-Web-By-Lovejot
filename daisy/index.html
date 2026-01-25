@@ -5,30 +5,90 @@
   <title>Daisy – Discord Music Bot</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Styles -->
   <link rel="stylesheet" href="styles.css" />
 
-  <!-- GSAP Animations -->
+  <!-- GSAP -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 </head>
 <body>
 
+  <!-- Background Shapes -->
+  <div class="bg-shapes">
+    <span class="shape s1"></span>
+    <span class="shape s2"></span>
+    <span class="shape s3"></span>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <strong>Daisy</strong>
+    <div>
+      <a href="/daisy">Home</a>
+      <a href="/daisy/commands">Commands</a>
+      <a href="/daisy/docs">Docs</a>
+      <a href="/daisy/dashboard">Dashboard</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
   <section class="hero">
     <h1 class="fade">Ready to upgrade your server?</h1>
-
-    <p class="fade delay">
-      Daisy is a high-performance Discord music bot built for clean audio,
-      stability, and modern communities.
+    <p class="fade">
+      Daisy is a modern Discord music bot built for clean audio,
+      performance, and 24/7 reliability.
     </p>
-
-    <div class="actions fade delay2">
-      <a href="#" class="btn primary">Add to Discord</a>
-      <a href="#" class="btn secondary">Support Server</a>
+    <div class="actions fade">
+      <a class="btn primary" href="#">Add to Discord</a>
+      <a class="btn secondary" href="#">Support Server</a>
     </div>
   </section>
 
-  <!-- Scripts -->
+  <!-- FEATURES -->
+  <section>
+    <h2 class="section-title fade">Powerful Features</h2>
+    <div class="feature-grid">
+      <div class="card fade">24/7 Playback</div>
+      <div class="card fade">High Quality Audio</div>
+      <div class="card fade">Interactive Player</div>
+      <div class="card fade">Role Permissions</div>
+      <div class="card fade">Playlists</div>
+      <div class="card fade">Fast & Stable</div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats">
+    <div class="stat fade"><strong>10K+</strong><span>Servers</span></div>
+    <div class="stat fade"><strong>1M+</strong><span>Commands</span></div>
+    <div class="stat fade"><strong>99.9%</strong><span>Uptime</span></div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <h2 class="section-title fade">FAQ</h2>
+
+    <div class="faq-item">
+      <button class="faq-q">Is Daisy free?</button>
+      <div class="faq-a">Yes, Daisy is free with optional upgrades.</div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q">Does it support 24/7?</button>
+      <div class="faq-a">Yes, Daisy can stay in voice channels.</div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2 class="fade">Add Daisy to your server</h2>
+    <a class="btn primary fade" href="#">Invite Daisy</a>
+  </section>
+
+  <footer>
+    <p>Daisy © 2026</p>
+  </footer>
+
   <script src="animations.js"></script>
 </body>
 </html>
