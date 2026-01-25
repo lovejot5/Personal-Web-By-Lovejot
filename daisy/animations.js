@@ -10,15 +10,6 @@ gsap.to(".fade", {
   delay: 0.3
 });
 
-// Soft glow pulse on primary button (Discord-like)
-gsap.to(".btn.primary", {
-  boxShadow: "0 0 26px rgba(0,198,255,0.65), 0 0 52px rgba(0,114,255,0.35)",
-  duration: 2.5,
-  repeat: -1,
-  yoyo: true,
-  ease: "sine.inOut"
-});
-
 // Floating background glow dots (soft motion effect)
 gsap.to(".hero", {
   backgroundPosition: "200% 200%",
