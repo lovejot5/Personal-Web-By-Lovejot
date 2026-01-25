@@ -20,16 +20,30 @@
     <span class="shape s3"></span>
   </div>
 
-  <!-- NAVBAR -->
-  <nav>
-    <strong>Daisy</strong>
-    <div>
-      <a href="/daisy">Home</a>
-      <a href="/daisy/commands">Commands</a>
-      <a href="/daisy/docs">Docs</a>
-      <a href="/daisy/dashboard">Dashboard</a>
+  <!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="logo">
+      <span class="logo-dot"></span>
+      Daisy
     </div>
-  </nav>
+
+    <button class="menu-btn" id="menuBtn">
+      ☰
+    </button>
+  </div>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="/daisy" class="menu-item">Home</a>
+    <a href="/daisy/commands" class="menu-item">Commands</a>
+    <a href="/daisy/docs" class="menu-item">Docs</a>
+
+    <a href="#" class="menu-btn-primary">
+      Add to Discord
+    </a>
+  </div>
+</header>
 
   <!-- HERO -->
   <section class="hero">
