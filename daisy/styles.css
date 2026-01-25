@@ -50,14 +50,18 @@ body {
 }
 
 .btn.primary {
-  background: #2aa8ff;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
   color: #ffffff;
-  box-shadow: 0 0 0 rgba(42, 168, 255, 0.6);
+  box-shadow:
+    0 0 18px rgba(0, 198, 255, 0.45),
+    0 0 36px rgba(0, 114, 255, 0.25);
 }
 
 .btn.primary:hover {
-  box-shadow: 0 0 26px rgba(42, 168, 255, 0.6);
-  transform: translateY(-1px);
+  box-shadow:
+    0 0 28px rgba(0, 198, 255, 0.7),
+    0 0 60px rgba(0, 114, 255, 0.45);
+  transform: translateY(-2px) scale(1.02);
 }
 
 .btn.secondary {
