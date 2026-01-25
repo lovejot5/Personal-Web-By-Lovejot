@@ -28,18 +28,25 @@
       Daisy
     </div>
 
-    <button class="menu-btn" id="menuBtn">
-      ☰
-    </button>
+    <!-- Desktop Nav -->
+    <nav class="nav-desktop">
+      <a id="navHome">Home</a>
+      <a id="navCommands">Commands</a>
+      <a id="navDocs">Docs</a>
+      <a class="btn primary small" id="inviteBtn">Add to Discord</a>
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button class="menu-btn" id="menuBtn">☰</button>
   </div>
 
-  <!-- MOBILE MENU -->
+  <!-- Mobile Menu -->
   <div class="mobile-menu" id="mobileMenu">
-    <a href="/daisy" class="menu-item">Home</a>
-    <a href="/daisy/commands" class="menu-item">Commands</a>
-    <a href="/daisy/docs" class="menu-item">Docs</a>
+    <a class="menu-item" id="mNavHome">Home</a>
+    <a class="menu-item" id="mNavCommands">Commands</a>
+    <a class="menu-item" id="mNavDocs">Docs</a>
 
-    <a href="#" class="menu-btn-primary">
+    <a class="menu-btn-primary" id="mInviteBtn">
       Add to Discord
     </a>
   </div>
