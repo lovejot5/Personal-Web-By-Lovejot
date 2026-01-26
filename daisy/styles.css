@@ -342,6 +342,23 @@ footer {
   background: linear-gradient(135deg, #00c6ff, #0072ff);
 }
 
+.nav-desktop a.active,
+.mobile-menu a.active {
+  color: #00c6ff;
+  position: relative;
+}
+
+.nav-desktop a.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(135deg,#00c6ff,#0072ff);
+  border-radius: 2px;
+}
+
 /* ===============================
    Desktop Breakpoint
 ================================ */
